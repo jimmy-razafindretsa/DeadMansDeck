@@ -1,0 +1,37 @@
+Dead Man's Deck - Third-party asset credits
+============================================
+
+3D models, textures and HDRI - Poly Haven (https://polyhaven.com), CC0 1.0
+-------------------------------------------------------------------------
+Dutch Ship Large 02        https://polyhaven.com/a/dutch_ship_large_02
+Dutch Ship Medium          https://polyhaven.com/a/dutch_ship_medium
+Cannon 01                  https://polyhaven.com/a/cannon_01
+Modular Wooden Pier        https://polyhaven.com/a/modular_wooden_pier
+Barrel 03                  https://polyhaven.com/a/barrel_03
+Wooden Lantern 01          https://polyhaven.com/a/wooden_lantern_01
+Wooden Handle Saber        https://polyhaven.com/a/wooden_handle_saber
+Wooden Crate 01            https://polyhaven.com/a/wooden_crate_01
+Wooden Crate 02            https://polyhaven.com/a/wooden_crate_02
+Wooden Bucket 01           https://polyhaven.com/a/wooden_bucket_01
+Dark Wooden Planks         https://polyhaven.com/a/dark_wooden_planks
+Kloppenheim 07 (Pure Sky)  https://polyhaven.com/a/kloppenheim_07_puresky
+
+UI art and sound effects - Kenney (https://kenney.nl), CC0 1.0
+--------------------------------------------------------------
+Fantasy UI Borders         https://kenney.nl/assets/fantasy-ui-borders
+Impact Sounds              https://kenney.nl/assets/impact-sounds
+RPG Audio                  https://kenney.nl/assets/rpg-audio
+
+Font
+----
+Pirata One by Rodrigo Fuenzalida and Nicolas Massi
+SIL Open Font License 1.1 - license text: Content/Assets/Fonts/PirataOne/OFL.txt
+https://fonts.google.com/specimen/Pirata+One
+
+To add when imported
+--------------------
+Human Skeleton by Salt Lake Manor (Fab), CC-BY 4.0 - attribution required (to add when imported)
+Wheellock Pistol by Dan3D (Fab), Fab Standard License (to add when imported)
+Vefects VFX packs (Fab), Fab Standard License (to add when imported)
+Sonniss GDC Game Audio Bundle, royalty-free (to add when imported)
+Mixamo animations (Adobe) (to add when imported)
