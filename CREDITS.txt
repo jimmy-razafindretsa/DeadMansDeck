@@ -30,8 +30,5 @@ https://fonts.google.com/specimen/Pirata+One
 
 To add when imported
 --------------------
-Human Skeleton by Salt Lake Manor (Fab), CC-BY 4.0 - attribution required (to add when imported)
-Wheellock Pistol by Dan3D (Fab), Fab Standard License (to add when imported)
 Vefects VFX packs (Fab), Fab Standard License (to add when imported)
 Sonniss GDC Game Audio Bundle, royalty-free (to add when imported)
-Mixamo animations (Adobe) (to add when imported)
