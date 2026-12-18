@@ -4,9 +4,9 @@ The rules for any coding agent working in this repository. They are mandatory.
 
 ## 1. Project Overview
 
-**Design source of truth:** the French GDD v1.0. Read [`Docs/GDD.md`](Docs/GDD.md), the text version. Don't parse [`DeadMansDeck_GDD_FR.pdf`](DeadMansDeck_GDD_FR.pdf), which is the original with figures. Check the GDD before designing any gameplay system, enemy, weapon, HUD element, or control binding. Follow its **Vital / Désiré** priorities and milestone schedule (M1–M5, ending early December 2026). If a request conflicts with the GDD, flag the conflict to the user.
+**Design source of truth:** the French GDD v1.1. Read [`Docs/GDD.md`](Docs/GDD.md), the text version. It overrides [`DeadMansDeck_GDD_FR.pdf`](DeadMansDeck_GDD_FR.pdf) (the v1.0 original with figures), which you should not parse. Check the GDD before designing any gameplay system, enemy, weapon, HUD element, or control binding. Follow its milestone schedule (M1–M5, ending late December 2026). Anything listed in **Partie 4 (Réduction de portée)** is out of scope: do not build it. If a request conflicts with the GDD, flag the conflict to the user.
 
-**Game summary:** a first-person arcade boarding-defense wave shooter. The player is the Revenant Captain defending the galleon deck: cannons sink skeleton rafts, and sabre plus flintlock clear boarders. Destructible Chaos railings act as barricades. The player loses if their HP or the hull integrity reaches 0.
+**Game summary:** a first-person arcade boarding-defense wave shooter. The player is the Revenant Captain defending the galleon deck: cannons sink skeleton rafts, and the sabre clears boarders. Destructible Chaos railings act as barricades. The player loses if their HP or the hull integrity reaches 0.
 
 | Item | Value |
 |---|---|
